@@ -13,9 +13,8 @@ seed = 200
 while True:
     rng = np.random.default_rng(seed)
 
-    processing_times = rng.integers(
-        10, 101, size=50
-    )
+    processing_times = [37, 100, 22, 58, 91, 54, 80, 63, 87, 72, 84, 57, 62, 23, 69, 59, 93, 90, 67, 97, 28, 56, 43, 60, 99, 24, 77, 10, 90, 81, 38, 33, 31, 18, 84, 29, 96, 31, 15, 48, 42, 83, 72, 15, 36, 27, 91, 56, 89, 39]
+
 
     total_time = np.sum(processing_times)
 
@@ -70,7 +69,7 @@ for run in range(20):
         "Optimal": result["best_makespan"] == lower_bound,
         "Improvement_Count": len(improvements),
         "First_Improvement": (
-            improvements[0] if improvements else None
+            improvements[0]+1 if improvements else None
         ),
         "Execution_Time": result["execution_time"]
     })

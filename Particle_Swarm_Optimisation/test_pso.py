@@ -1,7 +1,12 @@
-
 from particle_swarm import ParticleSwarmScheduling
 import numpy as np
 
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from metrics import calculate_metrics
 # ==========================================================
 # CONFIGURATION
 # ==========================================================
@@ -243,3 +248,12 @@ for i, jobs in enumerate(pso.gbest_schedule):
 
 print("\nConvergence History:")
 print(pso.convergence_history)
+
+
+calculate_metrics(
+    processing_times=processing_times,
+    num_machines=pso.num_machines,
+    best_makespan=pso.gbest_fitness,
+    initial_best=pso.initial_best,
+    algorithm="Particle Swarm Optimization"
+)

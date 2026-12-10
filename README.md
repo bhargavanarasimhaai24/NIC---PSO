@@ -205,8 +205,9 @@ $$\text{Optimization Accuracy}=\frac{C^*}{C_{\max}}\times100$$
 $$\text{Lower-bound Efficiency}=\frac{LB}{C_{\max}}\times100$$
 
 $$
-\text{Relative Percentage Deviation} = \frac{C_{\max} - C^*}{C^*} \times 100
+\text{Relative Percentage Deviation} = \frac{C_{\max} - C^{\*}}{C^{\*}} \times 100
 $$
+
 
 Here, $C^*$ is the verified optimal makespan. When it is unknown, report lower-bound efficiency and deviation from the lower bound instead of claiming exact optimization accuracy. A feasible schedule that reaches the lower bound is provably optimal.
 

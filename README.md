@@ -38,7 +38,7 @@ GA represents candidate solutions as permutations of job IDs and evolves a popul
 Fitness function:
 
 $$
-f(C_k)=\max(\operatorname{GreedySchedule}(C_k,P,M))
+f(C_k) = \max(\mathrm{GreedySchedule}(C_k, P, M))
 $$
 
 For a population of size $N$, rank $r=1$ denotes the best chromosome. The rank-based selection probability is:
@@ -57,7 +57,10 @@ PSO represents candidate solutions using continuous random-key vectors. Sorting 
 
 Fitness function:
 
-f(X_k)=\max(\operatorname{GreedySchedule}(\operatorname{argsort}(X_k),P,M))
+$$
+f(X_k) = \max(\mathrm{GreedySchedule}(\mathrm{argsort}(X_k), P, M))
+$$
+
 
 Velocity and position updates:
 

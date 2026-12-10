@@ -37,7 +37,9 @@ GA represents candidate solutions as permutations of job IDs and evolves a popul
 
 Fitness function:
 
+$$
 f(C_k)=\max(\operatorname{GreedySchedule}(C_k,P,M))
+$$
 
 For a population of size $N$, rank $r=1$ denotes the best chromosome. The rank-based selection probability is:
 

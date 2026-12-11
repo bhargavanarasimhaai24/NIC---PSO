@@ -37,7 +37,9 @@ GA represents candidate solutions as permutations of job IDs and evolves a popul
 
 Fitness function:
 
-$$f(C_k)=\max(\operatorname{GreedySchedule}(C_k,P,M))$$
+$$
+f(C_k) = \max(\mathrm{GreedySchedule}(C_k, P, M))
+$$
 
 For a population of size $N$, rank $r=1$ denotes the best chromosome. The rank-based selection probability is:
 
@@ -55,7 +57,10 @@ PSO represents candidate solutions using continuous random-key vectors. Sorting 
 
 Fitness function:
 
-$$f(X_k)=\max(\operatorname{GreedySchedule}(\operatorname{argsort}(X_k),P,M))$$
+$$
+f(X_k) = \max(\mathrm{GreedySchedule}(\mathrm{argsort}(X_k), P, M))
+$$
+
 
 Velocity and position updates:
 
@@ -202,7 +207,10 @@ $$\text{Optimization Accuracy}=\frac{C^*}{C_{\max}}\times100$$
 
 $$\text{Lower-bound Efficiency}=\frac{LB}{C_{\max}}\times100$$
 
-$$\text{Relative Percentage Deviation}=\frac{C_{\max}-C^*}{C^*}\times100$$
+$$
+\text{Relative Percentage Deviation} = \frac{C_{\max} - C^{\*}}{C^{\*}} \times 100
+$$
+
 
 Here, $C^*$ is the verified optimal makespan. When it is unknown, report lower-bound efficiency and deviation from the lower bound instead of claiming exact optimization accuracy. A feasible schedule that reaches the lower bound is provably optimal.
 
